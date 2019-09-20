@@ -11,5 +11,3 @@ Lenguajes y Compiladores (CE 3104). Segundo Semestre 2019
 > * Nayib Méndez Coto
 ***
 
-
-![PlanIteraciones](https://github.com/rubsalas/WazeTico/blob/master/PlanIteraciones.png)
