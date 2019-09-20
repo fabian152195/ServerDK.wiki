@@ -1,0 +1,1 @@
+## TODAS las funciones de la lógica
