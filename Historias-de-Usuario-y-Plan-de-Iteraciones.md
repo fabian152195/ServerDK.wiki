@@ -11,5 +11,6 @@
 * Yo como administrador quiero habilitar el juego para máximo dos clientes simultáneamente.
 * Yo como administrador quiero habilitar el modo observador para dos clientes por cada jugador activo.
 
+## Plan de Iteraciones
 
 ![planIteraciones](https://github.com/fabian152195/ServerDK/blob/master/PlanIteraciones.png)
