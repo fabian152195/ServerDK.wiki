@@ -1,4 +1,3 @@
-# Trabajo en conjunto
 
 domingo 08/09/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
 * Definimos historias de usuario
@@ -16,29 +15,11 @@ Martes 17/09/2019 8:45 pm - 5:30 ap del sábado: [Consulta Profe y reunión de p
 - Interfaz amigable con el jugador.
 - Diseñamos flujos de ejecución del juego
 
-Jueves 19/09/2019 8:45 pm - 5:30 ap del viernes: [Reunión de programación]
+Jueves 19/09/2019 8:45 pm - 5:30 am del viernes: [Reunión de programación]
 - Unión del servidor / cliente 
-- Documentación externa.
+- Documentación externa (Plan de Iteraciones).
 
-# Nayib
-
-Jueves 22/08/2019
-* 6:00 -> terminar de unir cosas junto con Rubén mientras pongo este proyecto y mi semestre en riesgo por ir usando mi compu en el bus.
-
-# Rubén
-
-Jueves 08/08/19
-- Planeamiento
-  - Historias de Usuario
-  - Features
-  - Repartición de Tareas
-  - Plan de Iteraciones
-
-# Fabián
-
-Jueves 08/08/19
-- Planeamiento
-  - Historias de Usuario
-  - Features
-  - Repartición de Tareas
-  - Plan de Iteraciones
+Domingo 20/09/2019 2:00 pm - 12:00 am sábado 21/09/2019: [Reunión de programación]
+- Finalización de unión servidor/cliente
+- Flujo de ejecución del juego
+- Documentación externa (Diagrama de clases, Descripción de Estructuras Utilizadas, Descripción de algoritmos utilizados, Manual de Usuario).
