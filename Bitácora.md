@@ -1,5 +1,4 @@
-
-domingo 08/09/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
+Domingo 08/09/2019: 7: 30 pm -> [REUNIÓN DE PLANIFICACIÓN]
 * Definimos historias de usuario
 * Plan de iteraciones y responsables de tareas
 
